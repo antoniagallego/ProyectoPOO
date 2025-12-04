@@ -1,0 +1,125 @@
+{
+  "servicios": [
+    {
+      "id": "SRV001",
+      "nombre": "Medicina General",
+      "tipo": "MEDICINA_GENERAL",
+      "descripcion": "Consulta médica general",
+      "requiereMedicinaGeneral": false
+    },
+    {
+      "id": "SRV002",
+      "nombre": "Dermatología",
+      "tipo": "DERMATOLOGIA",
+      "descripcion": "Consulta dermatológica",
+      "requiereMedicinaGeneral": true
+    },
+    {
+      "id": "SRV003",
+      "nombre": "Consulta Externa",
+      "tipo": "CONSULTA_EXTERNA",
+      "descripcion": "Consulta médica externa",
+      "requiereMedicinaGeneral": true
+    },
+    {
+      "id": "SRV004",
+      "nombre": "Ortopedia",
+      "tipo": "ORTOPEDIA",
+      "descripcion": "Consulta ortopédica",
+      "requiereMedicinaGeneral": true
+    },
+    {
+      "id": "SRV005",
+      "nombre": "Vacunación",
+      "tipo": "VACUNACION",
+      "descripcion": "Servicio de vacunación",
+      "requiereMedicinaGeneral": false
+    },
+    {
+      "id": "SRV006",
+      "nombre": "Fisioterapia",
+      "tipo": "FISIOTERAPIA",
+      "descripcion": "Sesión de fisioterapia",
+      "requiereMedicinaGeneral": false
+    },
+    {
+      "id": "SRV007",
+      "nombre": "Psicología",
+      "tipo": "PSICOLOGIA",
+      "descripcion": "Consulta psicológica",
+      "requiereMedicinaGeneral": true
+    },
+    {
+      "id": "SRV008",
+      "nombre": "Medicina Interna",
+      "tipo": "MEDICINA_INTERNA",
+      "descripcion": "Consulta de medicina interna",
+      "requiereMedicinaGeneral": true
+    }
+  ],
+  "ordenes": [],
+  "pacientes": [
+    {
+      "telefono": "3142357473",
+      "direccion": "a",
+      "fechaNacimiento": "2006-09-26",
+      "historiasClinicas": [],
+      "ordenesServicio": [],
+      "id": "PAC0007",
+      "nombre": "Antonia Gallego Marin",
+      "cedula": "1054862454",
+      "tipoUsuario": "PACIENTE",
+      "contrasena": ""
+    }
+  ],
+  "medicos": [
+    {
+      "especialidad": "MEDICINA_GENERAL",
+      "registroMedico": "RM-12345",
+      "consultasRealizadas": 0,
+      "id": "MED001",
+      "nombre": "Dr. Juan Pérez",
+      "cedula": "10001",
+      "tipoUsuario": "MEDICO",
+      "contrasena": "medico123"
+    },
+    {
+      "especialidad": "DERMATOLOGIA",
+      "registroMedico": "RM-12346",
+      "consultasRealizadas": 0,
+      "id": "MED002",
+      "nombre": "Dra. María González",
+      "cedula": "10002",
+      "tipoUsuario": "MEDICO",
+      "contrasena": "medico123"
+    },
+    {
+      "especialidad": "a",
+      "registroMedico": "a",
+      "telefono": "1234567",
+      "consultasRealizadas": 0,
+      "id": "MED0001",
+      "nombre": "Camila Gallego",
+      "cedula": "100003",
+      "tipoUsuario": "MEDICO",
+      "contrasena": "a"
+    }
+  ],
+  "consecutivos": {
+    "historia": 1,
+    "paciente": 8,
+    "orden": 1,
+    "medico": 2
+  },
+  "facturadores": [
+    {
+      "cargo": "Facturadora",
+      "id": "FAC001",
+      "nombre": "Ana Rodríguez",
+      "cedula": "20001",
+      "tipoUsuario": "FACTURADOR",
+      "contrasena": "admin123"
+    }
+  ],
+  "historias": []
+}
